@@ -12,7 +12,7 @@ Teemme työtä luokassa.
 
 ### 5. Projektiin Liittyvät Tehtäväkokonaisuudet Ja Niiden Jakautuminen
 
-Sovelluksen Back- ja Frontendin rakentaminen, sekä niihin tarvittavat sivut, mm.
+Sovelluksen Back- ja Frontendin rakentaminen, sekä niihin kuuluvat sivut, mm.
 
 * Etusivu
 * Yksittäinen resepti
