@@ -16,7 +16,7 @@ Sovelluksen Back- ja Frontendin rakentaminen, sekä niihin kuuluvat sivut, mm.
 
 * Etusivu
 * Yksittäinen resepti
-* Lomake reseptien lisäämistä varten niin front- kuin backendin kautta.
+* Lomake reseptien lisäämistä varten niin front- kuin backendin (admin) kautta.
 
 ### 6. Projektin Aikataulutus
 
