@@ -1,17 +1,31 @@
-## 1. Projektin Tausta Eli Mihin Projekti Liittyy
+### 1. Projektin Tausta Eli Mihin Projekti Liittyy
 
 Asiakas haluaa palvelun jossa käyttäjä pystyy etsimään sekä rajaamaan reseptejä raaka-aineiden perusteella.
 
-## 2. Projektin Tavoitteet Eli Mitä Projektilla Tavoitellaan
+### 2. Projektin Tavoitteet Eli Mitä Projektilla Tavoitellaan
 
 Helppokäyttöinen reseptiaplikaatio
 
-## 3. Projektin Organisoituminen Ja Resursointi
+### 3. Projektin Organisoituminen Ja Resursointi
 
-## 5. Projektiin Liittyvät Tehtäväkokonaisuudet Ja Niiden Jakautuminen
+Teemme työtä luokassa.
 
-## 6. Projektin Aikataulutus
+### 5. Projektiin Liittyvät Tehtäväkokonaisuudet Ja Niiden Jakautuminen
 
-## 9. Projektin Raportointi
+Sovelluksen Back- ja Frontendin rakentaminen, sekä niihin tarvittavat sivut, mm.
 
-## 10. Projektiin Liittyvä Viestintä
+* Etusivu
+* Yksittäinen resepti
+* Lomake reseptien lisäämistä varten niin front- kuin backendin kautta.
+
+### 6. Projektin Aikataulutus
+
+Teemme työtä luokassa (ma-to) jouluun saakka.
+
+### 9. Projektin Raportointi
+
+Raportoimme tilaajalle sitä mukaa mitä he haluavat projektista nähdä / mitä me saamme valmiiksi.
+
+### 10. Projektiin Liittyvä Viestintä
+
+Viestimme tilaajalle Microsoft Teams:in kautta.
