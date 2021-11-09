@@ -1,10 +1,16 @@
 # jQuery.AutoColumnList
 
-
-
 Linkki source codeen - [Neolot](https://neolot.com/narabotki/autocolumnlist-jquery-plugin-dlya-razdeleniya-spiskov-na-kolonki)
 
 Tämän jQuery lisäosan avulla muutimme reseptien raaka-aineet listoista columneiksi. **(add_resepti.html)**
+
+## Ilman koodia...
+
+![Raaka-aineluettelo ilman jQuery koodia](https://raw.githubusercontent.com/SergeiVasilyev/Cookbook/main/documenti%20kuva/chrome_mBfyoFa5cK.png)
+
+## Koodilla...
+
+![Raaka-aineluettelo jQueryllä](https://raw.githubusercontent.com/SergeiVasilyev/Cookbook/main/documenti%20kuva/chrome_zeI6cQy94Q.png)
 
 ## Options
 
