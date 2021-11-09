@@ -4,4 +4,4 @@ Lisäsimme reseptien lisäämis- sekä muokkaussivulle rich text editorin _('wha
 
 ## Asentaminen
 
-Ohjeet editorin asentamiseen Djangoon löytyy osoitteesta - [https://github.com/django-ckeditor/django-ckeditor#installation](https://github.com/django-ckeditor/django-ckeditor#installation)
+Ohjeet editorin asentamiseen Djangoon löytyy osoitteesta - [https://github.com/django-ckeditor/django-ckeditor#django-ckeditor](https://github.com/django-ckeditor/django-ckeditor#django-ckeditor)
