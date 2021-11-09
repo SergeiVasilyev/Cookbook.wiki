@@ -8,9 +8,13 @@ Tämän jQuery lisäosan avulla muutimme reseptien raaka-aineet listoista column
 
 ![Raaka-aineluettelo ilman jQuery koodia](https://raw.githubusercontent.com/SergeiVasilyev/Cookbook/main/documenti%20kuva/chrome_mBfyoFa5cK.png)
 
+![HTML koodi ilman jQueryä](https://raw.githubusercontent.com/SergeiVasilyev/Cookbook/main/documenti%20kuva/chrome_AVkTFC4ITL.png)
+
 ## Koodilla...
 
 ![Raaka-aineluettelo jQueryllä](https://raw.githubusercontent.com/SergeiVasilyev/Cookbook/main/documenti%20kuva/chrome_zeI6cQy94Q.png)
+
+![HTML koodi jQueryllä](https://raw.githubusercontent.com/SergeiVasilyev/Cookbook/main/documenti%20kuva/chrome_awnUwQRFAH.png)
 
 ## Options
 
