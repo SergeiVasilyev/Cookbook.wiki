@@ -1,4 +1,4 @@
-# jQuery.AutoColumnList
+# Autocolumn Scripti jQueryn Avulla - jQuery.AutoColumnList
 
 
 
