@@ -30,4 +30,10 @@ def search(request):
 | 2 | `body_text_items = Recipe.objects.filter(body_text__icontains=request_form)` | Etsii reseptejä joiden leipätekstissä hakusana ilmaantuu |
 | 3 | `headline_items = Recipe.objects.filter(headline__icontains=request_form)` | Etsii reseptejä joiden otsikossa hakusana ilmaantuu |
 
+### distinct()
+
 Jottei hakutuloksissa olisi reseptien kaksoiskappaleita, käytimme Djangon `distinct()` toimintoa rajataksemme kyselyn tuloksia jottei sama resepti näkyisi hakutuloksissa useammin kuin kerran. Esim. hakusana - "kana", voi ilmaantua reseptin raaka-aineena, reseptin otsikossa, kuin myös leipätekstissä.
+
+### icontains
+
+Käytimme myös Djangon `icontains` filtteriä `contains` filtterin sijaan ja tämän ansiosta käyttäjä voi etsiä esim ilmaisulla "kan" ja ohjelma osaa etsiä vaikkeivat sanat olisi kokonaisia.
