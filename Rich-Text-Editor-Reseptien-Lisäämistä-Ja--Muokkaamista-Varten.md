@@ -10,6 +10,7 @@ Ohjeet editorin asentamiseen Djangoon löytyy osoitteesta - [https://github.com/
 
 Teimme editoriin omat asetukset jotta vaihtoehtojen määrä ei olisi niin suuri...
 
+Asetukset löytyvät projektin alta `settings.py` tiedostosta.
 
 ```python
 CKEDITOR_UPLOAD_PATH = "uploads/"
@@ -45,3 +46,7 @@ CKEDITOR_CONFIGS = {
     }
 }
 ```
+
+Asetusten jälkeen, editori näyttää tältä...
+
+![Rich Text Editor meidän asetuksilla](https://github.com/SergeiVasilyev/Cookbook/blob/juhani/documenti%20kuva/Rich%20Text%20Editor.png?raw=true)
