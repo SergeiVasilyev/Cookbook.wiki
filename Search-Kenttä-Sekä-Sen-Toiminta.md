@@ -1,1 +1,33 @@
-KESKEN!
+## Reseptien Etsiminen "Search" Kentän Avulla
+
+Teimme Djangon / Pythonin avulla sovellukseemme toiminnon jolla käyttäjä pystyy etsimään reseptejä hakusanoilla. Alla oleva funktio löytyy projektin `views.py` tiedostosta.
+
+```python
+def search(request):  
+    if request.method == 'GET':
+        print('search_form: ', request.GET.get('search_form'))
+        request_form = request.GET.get('search_form')
+        items = Ingredient.objects.filter(ing_name__icontains=request_form) # KOODI 1
+        body_text_items = Recipe.objects.filter(body_text__icontains=request_form) # KOODI 2
+        headline_items = Recipe.objects.filter(headline__icontains=request_form) # KOODI 3
+        if not items.exists() and not body_text_items.exists() and not headline_items.exists():
+            recipes = None
+            print('recipes ', None)
+        else:
+            recipes = Recipe.objects.filter(Q(ingredients__in=items) | Q(body_text__icontains=request_form) | Q(headline__icontains=request_form)).distinct()
+            print('recipes ', recipes)
+    context = {
+        'recipes': recipes,
+    }
+    return render(request, 'resepti_app/index.html', context)
+```
+
+## Reseptien Etsiminen... MITEN?
+
+| Järjestys | Koodi | Mitä Se Tekee? |
+|-----|------|----------|
+| 1 | `items = Ingredient.objects.filter(ing_name__icontains=request_form)` | Etsii reseptejä raaka-aineiden perusteella |
+| 2 | `body_text_items = Recipe.objects.filter(body_text__icontains=request_form)` | Etsii reseptejä joiden leipätekstissä hakusana ilmaantuu |
+| 3 | `headline_items = Recipe.objects.filter(headline__icontains=request_form)` | Etsii reseptejä joiden otsikossa hakusana ilmaantuu |
+
+Jottei hakutuloksissa olisi reseptien kaksoiskappaleita, käytimme Djangon `distinct()` toimintoa rajataksemme kyselyn tuloksia jottei sama resepti näkyisi hakutuloksissa useammin kuin kerran. Esim. hakusana - "kana", voi ilmaantua reseptin raaka-aineena, reseptin otsikossa, kuin myös leipätekstissä.
