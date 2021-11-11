@@ -38,7 +38,12 @@ Jottei hakutuloksissa olisi reseptien kaksoiskappaleita, käytimme Djangon `dist
 
 Käytimme myös Djangon `icontains` filtteriä `contains` filtterin sijaan ja tämän ansiosta käyttäjä voi etsiä esim ilmaisulla "kan" ja ohjelma osaa etsiä vaikkeivat sanat olisi kokonaisia.
 
-### Q ja |
+```python
+recipes = Recipe.objects.filter(Q(ingredients__in=items) | Q(body_text__icontains=request_form) | Q(headline__icontains=request_form)).distinct()
+            print('recipes ', recipes)
+```
+
+### "Q" ja "|"
 
 Iso "Q" koodissa on Djangon ominaisuus jonka avulla voimme tehdä monimutkaisia kyselyitä vähemmällä ja yksinkertaisella koodilla. Lisätietoa kyseisestä methodista löytyy tältä sivulta - [https://micropyramid.com/blog/querying-with-django-q-objects/](https://micropyramid.com/blog/querying-with-django-q-objects/)
 
