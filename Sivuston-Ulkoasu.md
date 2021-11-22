@@ -1,4 +1,4 @@
-# Miten
+# Miten?
 
 Loimme sivuston ulkoasun käyttäen HTML:ää, Bootstrappia sekä puhdasta CSS:ää jos Bootstrapillä ei pystynyt _(tai emme ainakaan löytäneet ratkaisua)_ jotain tekemään.
 
