@@ -1,6 +1,10 @@
 ## Reseptien Etsiminen "Search" Kentän Avulla
 
-Teimme Djangon / Pythonin avulla sovellukseemme toiminnon jolla käyttäjä pystyy etsimään reseptejä hakusanoilla. Alla oleva funktio löytyy projektin `views.py` tiedostosta.
+Teimme Djangon / Pythonin avulla sovellukseemme toiminnon jolla käyttäjä pystyy etsimään reseptejä hakusanoilla.
+
+![Search kenttä Kokkikamu sovelluksessa.](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Search%20kentt%C3%A4.png)
+
+Alla oleva funktio jonka avulla reseptejä etsitään löytyy projektin `views.py` tiedostosta.
 
 ```python
 def search(request):  
@@ -34,9 +38,13 @@ def search(request):
 
 Jottei hakutuloksissa olisi reseptien kaksoiskappaleita, käytimme Djangon `distinct()` toimintoa rajataksemme kyselyn tuloksia jottei sama resepti näkyisi hakutuloksissa useammin kuin kerran. Esim. hakusana - "kana", voi ilmaantua reseptin raaka-aineena, reseptin otsikossa, kuin myös leipätekstissä.
 
+![kanan etsiminen](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/searching_for_kana.png)
+
 ### icontains
 
 Käytimme myös Djangon `icontains` filtteriä `contains` filtterin sijaan ja tämän ansiosta käyttäjä voi etsiä esim ilmaisulla "kan" ja ohjelma osaa etsiä vaikkeivat sanat olisi kokonaisia.
+
+![Etsiä "kan"](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/searching_for_kan.png)
 
 ```python
 recipes = Recipe.objects.filter(Q(ingredients__in=items) | Q(body_text__icontains=request_form) | Q(headline__icontains=request_form)).distinct()
@@ -48,3 +56,7 @@ recipes = Recipe.objects.filter(Q(ingredients__in=items) | Q(body_text__icontain
 Iso "Q" koodissa on Djangon ominaisuus jonka avulla voimme tehdä monimutkaisia kyselyitä vähemmällä ja yksinkertaisella koodilla. Lisätietoa kyseisestä methodista löytyy tältä sivulta - [https://micropyramid.com/blog/querying-with-django-q-objects/](https://micropyramid.com/blog/querying-with-django-q-objects/)
 
 Pystyviiva "|" on Python koodia joka on vastine sanalle OR.
+
+## Jos Tuloksia Ei Lötynyt...
+
+![hakusi ei tuottanut tuloksia](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/hakusi_ei_tuottanut_tuloksia.png)
