@@ -174,7 +174,7 @@ Korttien HTML / Bootstrap löytyy tiedostosta `index.html`.
     </div>
 ```
 
-Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston alta.
+Tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston alta.
 
 ```CSS
 .content_warp_recipe{
