@@ -2,7 +2,7 @@
 
 Loimme sivuston ulkoasun käyttäen HTML:ää, Bootstrappia sekä puhdasta CSS:ää jos Bootstrapillä ei pystynyt _(tai emme ainakaan löytäneet ratkaisua)_ jotain tekemään.
 
-## Taustakuva, Fontti, jne.
+## 1. Sivuston Taustakuva, Fontti, Jne.
 
 ```CSS
 body {
@@ -13,7 +13,7 @@ body {
 }
 ```
 
-## Navbar
+## 2. Navbar
 
 ![Kokkikamu Navbar](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Navbar.png)
 
@@ -67,7 +67,7 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedo
 }
 ```
 
-## Search Kenttä
+## 3. Search Kenttä
 
 ![Search kenttä](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Search%20kentt%C3%A4.png?raw=true)
 
@@ -144,7 +144,7 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `search.css` tie
 }
 ```
 
-## Reseptikorttien Listaus
+## 4. Reseptikorttien Listaus
 
 Reseptien listauksessa käytimme [Bootstrapin Cards](https://getbootstrap.com/docs/5.0/components/card/#example) ominaisuutta, jonka avulla reseptit voidaan listata etusivulla sekä hakutuloksissa vierekkäisiin ja allekkaisiin kortteihin.
 
@@ -152,7 +152,55 @@ Reseptien listauksessa käytimme [Bootstrapin Cards](https://getbootstrap.com/do
 
 Korttien HTML / Bootstrap löytyy tiedostosta `index.html`.
 
-
+```HTML
+<div class="content_warp_recipe">
+    <div class="card_warp row mt-4 mb-4">
+        {% if recipes %}
+        {% for el in recipes %}
+            <div class="card mx-2 my-2">
+                <img src="{{el.image.url}}" class="card-img-top pt-2" alt="{{el.image}}">
+                <div class="card-body">
+                    <h5 class="card-title">{{el.headline}}</h5>
+                    <p class="card-text">{{el.body_text|truncatechars:63|striptags|safe}}</p> <!--slice:":80"-->
+                    <a href="{% url 'resepti' el.id %}" class="btn btn-primary">Lue lisää</a>
+                </div>
+            </div>
+        {% endfor %}
+        {% else %}
+        <div class="mt-5" style="text-align: center;">
+            <p style="font-size: 2em">Hakusi ei tuottanut tuloksia &#128546;</p>
+        </div>
+        {% endif %}
+    </div>
+```
 
 Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston alta.
 
+```CSS
+.content_warp_recipe{
+    max-width: 1190px;
+}
+    .card-text{
+        font-size: 1em;
+        word-break: break-all;
+    }
+    .card img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        object-position: 0% 20%;
+    }
+
+    .card_warp{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(18em, 1fr));
+        grid-template-rows: auto;
+        column-gap: 10px;
+        justify-items: center;
+    }
+
+    .card{
+        display: grid;
+        max-width: 18em;
+    }
+```
