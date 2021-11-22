@@ -55,3 +55,81 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedo
     font-weight: bold;
 }
 ```
+
+## Search Kenttä
+
+![Search kenttä](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Search%20kentt%C3%A4.png?raw=true)
+
+Search kentän HTML / Bootstrap löytyy tiedostosta `search.html`.
+
+```HTML
+<div class="container">
+    <div class="row height d-flex justify-content-center align-items-center">
+        <div class="col">
+            <div class="search">
+                <form action="{% url 'search' %}" method="get">
+                <input name="search_form" type="text" class="form-control" placeholder="Etsi reseptejä..."> 
+                <!-- <a href="{% url 'search' %}"> -->
+                    <button class="btn btn-primary">
+                        <i class="bi bi-search"></i>
+                    </button>  
+                <!-- </a>   -->
+                </form>
+                
+            </div>
+        </div>
+    </div>
+</div>
+```
+Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `search.css` tiedoston alta.
+
+```CSS
+.col{
+    max-width: 1000px;
+}
+
+.height {
+    height: 20vw;
+    /* height: calc(20vw); */
+    background-repeat: repeat-y;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0)), url('pics/food.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.search {
+    position: relative;
+}
+
+.search input {
+    height: 60px;
+    text-indent: 25px;
+    border: 1.5px solid #0F1217
+}
+
+.search input:focus {
+    box-shadow: none;
+    border: 1.5px solid #DDDEE0
+}
+
+.search .fa-search {
+    position: absolute;
+    top: 20px;
+    left: 16px;
+}
+
+.search button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    height: 50px;
+    width: 110px;
+    background: #0D0E13;
+    border-color: #41414D;
+}
+
+.search button:hover {
+    background-color: #E78932;
+    border-color: #D98851;
+}
+```
