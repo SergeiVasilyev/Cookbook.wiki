@@ -154,5 +154,5 @@ Korttien HTML / Bootstrap löytyy tiedostosta `index.html`.
 
 
 
-Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät main.css tiedoston alta.
+Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston alta.
 
