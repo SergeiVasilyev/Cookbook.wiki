@@ -2,6 +2,17 @@
 
 Loimme sivuston ulkoasun käyttäen HTML:ää, Bootstrappia sekä puhdasta CSS:ää jos Bootstrapillä ei pystynyt _(tai emme ainakaan löytäneet ratkaisua)_ jotain tekemään.
 
+## Taustakuva, Fontti, jne.
+
+```CSS
+body {
+    font-family: "Poppins", sans-serif; /* Projektissa käytettävä fontti */
+    font-weight: 300; /* Fontin lihavuus bodyn sisällä */
+    min-width: 360px; /* Ruudun minimi leveys ruudun koota muuttaessa. BODY AINA VÄHINTÄÄN 360px */
+    background: linear-gradient(0deg, rgba(255, 255, 239, 0.9), rgba(255, 255, 239, 0.90)), url('pics/patterni-konfeti.png'); /* Taustakuva sekä sen taustaväri */
+}
+```
+
 ## Navbar
 
 ![Kokkikamu Navbar](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Navbar.png)
@@ -72,8 +83,7 @@ Search kentän HTML / Bootstrap löytyy tiedostosta `search.html`.
                 <!-- <a href="{% url 'search' %}"> -->
                     <button class="btn btn-primary">
                         <i class="bi bi-search"></i>
-                    </button>  
-                <!-- </a>   -->
+                    </button>
                 </form>
                 
             </div>
@@ -133,3 +143,16 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `search.css` tie
     border-color: #D98851;
 }
 ```
+
+## Reseptikorttien Listaus
+
+Reseptien listauksessa käytimme [Bootstrapin Cards](https://getbootstrap.com/docs/5.0/components/card/#example) ominaisuutta, jonka avulla reseptit voidaan listata etusivulla sekä hakutuloksissa vierekkäisiin ja allekkaisiin kortteihin.
+
+![Reseptit kortteina](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Cards.png?raw=true)
+
+Korttien HTML / Bootstrap löytyy tiedostosta `index.html`.
+
+
+
+Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät main.css tiedoston alta.
+
