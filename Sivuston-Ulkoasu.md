@@ -25,7 +25,7 @@ Sivustolla on yksinkertainen navigointipalkki jonka tekemiseen käytimme Bootstr
             <div class="row justify-content-md-center">
                 <nav class="navbar navbar-expand-sm navbar-light sticky-top" style="background-color: #ffffef;">
                     <div class="container-fluid ps-5">
-                        <a class="navbar-brand" href="{% url 'home' %}">
+                        <a class="navbar-brand" href="{% url 'home' %}"> <!-- Logoa klikkaamalla pääsee etusivulle -->
                             <img src="{% static 'resepti_app/logo/rsz_1logo_transparent.png' %}" alt="logo">
                         </a>
                         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
