@@ -53,9 +53,8 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedo
 
 ```CSS
 .navbar-brand img{
-    width: 100%;
-    height: 50px;
-    /* border: 1px red solid; */
+    width: 100%; /* Projektiin ladatun logon leveys on 100% */
+    height: 50px; /* Logon korkeus on 50 pikseliä */
 }
 
 .navbar-nav{
