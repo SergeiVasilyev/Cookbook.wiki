@@ -98,8 +98,7 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `search.css` tie
 }
 
 .height {
-    height: 20vw;
-    /* height: calc(20vw); */
+    height: 20vw; /* vw = viewport width. Jos laitteen ruudun näkymä on 1000px leveä, asetuksella 20vw = elementti vie ruudusta tilaa leveyssuunnassa 200px.*/
     background-repeat: repeat-y;
     background: linear-gradient(0deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0)), url('pics/food.jpg');
     background-position: center;
