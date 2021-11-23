@@ -21,3 +21,9 @@ Reseptejä voi lisätä projektiin front-endin kautta täytettävällä formilla
 ## Kategorian Valitseminen Tai Lisäys Sekä Reseptin Lisäys Sivustolle...
 
 ![reseptin lisäys](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/ruokalajin_valitseminen_reseptin_lis%C3%A4ys.png)
+
+# Reseptien Muokkaus
+
+Olemassa olevia reseptejä voi myös muokata jokaisen reseptin oikeassa yläkulmassa sijaitsevan napin avulla.
+
+![reseptin muokkaaminen](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/reseptin_muokkaaminen.png)
