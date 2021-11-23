@@ -1,0 +1,3 @@
+# Tietokannassamme olevat taulut näkyvät tässä...
+
+![taulut tietokannassa](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/tietokanta_taulut.png)
