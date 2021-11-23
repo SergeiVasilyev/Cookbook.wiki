@@ -1,0 +1,23 @@
+# Reseptien Lisääminen
+
+Reseptejä voi lisätä projektiin front-endin kautta täytettävällä formilla johon lisätään reseptin otsikko, raaka-aineet sekä niiden määrät, kuva valmiista annoksesta sekä ruokalaji johon resepti kuuluu.
+
+## Otsikon Ja Raaka-aineiden Sekä Niiden Määrien Lisäys...
+
+![otsikko ja raaka-aineiden lisäys](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/reseptin_otsikon_ja_raakaaineiden_lis%C3%A4ys.png)
+
+## Reseptin Valmistamisen Ohjeet...
+
+![reseptin valmistuksen ohjeet](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/reseptin_ohjeiden_lis%C3%A4ys.png)
+
+## Lisätään Kuva Valmiista Annoksesta...
+
+![kuva valmiista annoksesta](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/kuvan_lis%C3%A4ys_reseptiin.png)
+
+## Reseptin Pääraakaineiden Lisäys...
+
+![pääraaka-aineiden lisäys](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/paaraaka_aineiden_valitseminen.png)
+
+## Kategorian Valitseminen Tai Lisäys Sekä Reseptin Lisäys Sivustolle...
+
+![reseptin lisäys](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/ruokalajin_valitseminen_reseptin_lis%C3%A4ys.png)
