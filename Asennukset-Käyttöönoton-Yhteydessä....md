@@ -25,7 +25,3 @@ Jotta voimme käyttää rich-text editoria sovelluksessamme meidän täytyy asen
 Jotta sovellukseen pystyy lataamaan kuvia tarvitaan Pillow laajennus jonka pystyy asentamaan komennolla...
 
 `python -m pip install Pillow`
-
-## SOVELLUS TOIMII!!!
-
-Tämän kaiken jälkeen sovelluksen pitäisi toimia!
