@@ -49,4 +49,4 @@ CKEDITOR_CONFIGS = {
 
 Asetusten jälkeen, editori näyttää tältä...
 
-![Rich Text Editor meidän asetuksilla](https://github.com/SergeiVasilyev/Cookbook/blob/juhani/documenti%20kuva/Rich%20Text%20Editor.png?raw=true)
+![Rich text editor meidän asetuksilla](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Rich%20Text%20Editor.png)
