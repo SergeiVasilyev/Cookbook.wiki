@@ -282,3 +282,5 @@ Tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston a
     max-width: 1190px;
 }
 ```
+
+## 7. Sivuston Footer
