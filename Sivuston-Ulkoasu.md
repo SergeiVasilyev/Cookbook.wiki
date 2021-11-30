@@ -13,9 +13,15 @@ body {
 }
 ```
 
-## 2. Navbar
+## 2. Navbar Tietokoneella
 
 ![Kokkikamu Navbar](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Navbar.png)
+
+## 3. Navbar Mobiililaitteella
+
+Navbar Avattuna  |  Ja Suljettuna
+:-------------------------:|:-------------------------:
+![navbar mobiililaitteella](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/hampurilainen%20icon%20ja%20menu.png)  |  ![navbar mobiililaitteella](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/hampurilainen%20icon.png)
 
 Sivustolla on yksinkertainen navigointipalkki jonka tekemiseen käytimme Bootstrapiä - [Bootstrap Nav](https://getbootstrap.com/docs/5.1/components/navbar/#nav) --> Navbar löytyy `base.html` tiedostosta. Tässä valmis HTML tiedosto:
 
@@ -66,7 +72,7 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedo
 }
 ```
 
-## 3. Search Kenttä
+## 4. Search Kenttä
 
 ![Search kenttä](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Search%20kentt%C3%A4.png?raw=true)
 
@@ -142,7 +148,7 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `search.css` tie
 }
 ```
 
-## 4. Reseptikorttien Listaus
+## 5. Reseptikorttien Listaus
 
 Reseptien listauksessa käytimme [Bootstrapin Cards](https://getbootstrap.com/docs/5.0/components/card/#example) ominaisuutta, jonka avulla reseptit voidaan listata etusivulla sekä hakutuloksissa vierekkäisiin ja allekkaisiin kortteihin.
 
