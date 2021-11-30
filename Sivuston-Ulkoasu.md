@@ -285,7 +285,7 @@ Tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston a
 
 ## 7. Sivuston Footer
 
-Sivuston footer osio sisältää "copyright" huomautuksen ja linkit Kokkikamun sosiaalisen median kanaviin... jos ne siis olisi.
+Sivuston footer osio sisältää "copyright" huomautuksen ja linkit Kokkikamun sosiaalisen median kanaviin... jos ne siis olisi olemassa.
 
 ![kokkikamu footer](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/footer.png)
 
