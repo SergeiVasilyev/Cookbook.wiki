@@ -284,3 +284,28 @@ Tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston a
 ```
 
 ## 7. Sivuston Footer
+
+Sivuston footer osio sisältää "copyright" huomautuksen ja linkit Kokkikamun sosiaalisen median kanaviin... jos niitä siis olisi.
+
+![kokkikamu footer](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/footer.png)
+
+Footer osion HTML / Bootstrap löytyy tiedostosta `base.html`.
+
+```HTML
+<footer>
+        <div class="container mt-3 mb-3" style="text-align: center;">
+            <ul class="list-inline mb-3" style="font-size: 2em; color: darkred;">
+                <li class="list-inline-item"><a class="link social-link rounded-circle" href="#">
+                    <i class="bi bi-facebook" style="color:firebrick;"></i></a>
+                </li>
+                <li class="list-inline-item"><a class="link social-link rounded-circle" href="#">
+                    <i class="bi bi-twitter" style="color:firebrick;"></i></a>
+                </li>
+                <li class="list-inline-item"><a class="link social-link rounded-circle" href="#">
+                    <i class="bi bi-github" style="color:firebrick;"></i></a>
+                </li>
+            </ul>
+            <p class="text-muted mb-0 small">Copyright  © Kokkikamu 2021</p>
+        </div>
+    </footer>
+```
