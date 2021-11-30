@@ -2,6 +2,8 @@
 
 Loimme sivuston ulkoasun käyttäen HTML:ää, Bootstrappia sekä puhdasta CSS:ää jos Bootstrapillä ei pystynyt _(tai emme ainakaan löytäneet ratkaisua)_ jotain tekemään.
 
+***
+
 ## 1. Sivuston Taustakuva, Fontti, Jne.
 
 ```CSS
@@ -12,6 +14,7 @@ body {
     background: linear-gradient(0deg, rgba(255, 255, 239, 0.9), rgba(255, 255, 239, 0.90)), url('pics/patterni-konfeti.png'); /* Taustakuva sekä sen taustaväri */
 }
 ```
+***
 
 ## 2. Navbar Tietokoneella
 
@@ -71,6 +74,8 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedo
     font-weight: bold;
 }
 ```
+
+***
 
 ## 4. Search Kenttä
 
@@ -147,6 +152,7 @@ Sekä tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `search.css` tie
     border-color: #D98851;
 }
 ```
+***
 
 ## 5. Reseptikorttien Listaus
 
@@ -207,4 +213,72 @@ Tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston a
         display: grid;
         max-width: 18em;
     }
+```
+***
+
+## 6. Yksittäinen Reseptisivu
+
+Yksittäinen reseptisivu näyttää tältä...
+
+Näkymää loitonnettu, jotta kaikki saatiin yhteen kuvaan.
+
+_Kuvassa ei näy sivuston navigointipalkkia eikä footeria!_
+
+![reseptisivu](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/resepti%20sivu.png)
+
+Reseptisivun HTML / Bootstrap löytyy tiedostosta `resepti.html`.
+
+```HTML
+<div class="content_warp_recipe">
+    <div class="row mb-5 px-5" style="background-color: white;">
+            <div class="d-inline-block d-flex justify-content-between mt-5 mb-2">
+                <div>
+                    <h1>{{recipe.headline}}</h1>
+                    <a class="cat_link" href="{% url 'search_category' recipe.categoryFK_id %}"><p>{{recipe.categoryFK}}</p></a>
+                </div>
+                <div>
+                    <a href="{% url 'poista_resepti' recipe.id %}" class="btn btn-danger px-4 my-2 mx-3" style="border: 0;">
+                        Poista
+                    </a>
+                    <a href="{% url 'edit_resepti' recipe.id %}" class="btn btn-success px-4 my-2 btn_bgcolor">
+                        Muokkaa
+                    </a>
+                </div>
+            </div>
+        <img src="{{recipe.image.url}}" alt="kuva" class="pb-3 img_crop">
+        <div class="my-5">
+        {% for ing_amount in recipe_ingredients %}
+            <div class="row">
+                <div class="col" style="text-align: right; font-weight: 600;">
+                    {{ ing_amount.ingredient }}
+                </div>
+                <div class="col">
+                    {{ ing_amount.amount }}
+                </div>
+            </div>
+        {% endfor %}
+        </div>
+        <div class="mb-5">
+            <h2>Ohjeet</h2>
+            <span>
+                {{recipe.body_text|safe}}
+            </span>
+        </div>
+    </div>
+</div>
+```
+
+Tarvittavat muokkaukset tehtiin CSS:llä jotka löytyvät `main.css` tiedoston alta.
+
+```CSS
+.img_crop{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: 0% 20%;
+}
+
+.content_warp_recipe{
+    max-width: 1190px;
+}
 ```
