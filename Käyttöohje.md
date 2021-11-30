@@ -4,7 +4,7 @@ Reseptejä voi lisätä projektiin front-endin kautta täytettävällä formilla
 
 ## Otsikon Ja Raaka-aineiden Sekä Niiden Määrien Lisäys...
 
-![otsikko ja raaka-aineiden lisäys](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/reseptin_otsikon_ja_raakaaineiden_lis%C3%A4ys.png)
+![otsikko ja raaka-aineiden lisäys](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/raaka-aine%20ja%20ainem%C3%A4%C3%A4r%C3%A4%20kent%C3%A4t.png)
 
 ## Reseptin Valmistamisen Ohjeet...
 
