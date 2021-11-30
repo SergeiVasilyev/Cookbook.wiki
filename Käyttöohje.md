@@ -24,6 +24,8 @@ Reseptejä voi lisätä projektiin front-endin kautta täytettävällä formilla
 
 # Reseptien Muokkaus
 
-Olemassa olevia reseptejä voi myös muokata jokaisen reseptin oikeassa yläkulmassa sijaitsevan napin avulla.
+Olemassa olevia reseptejä voi myös muokata jokaisen reseptin oikeassa yläkulmassa sijaitsevan napin avulla, sekä poistaa sivustolta kokonaan sen vasemmalla puolella olevalla napilla.
 
-![reseptin muokkaaminen](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/reseptin_muokkaaminen.png)
+Reseptin otsikon alapuolella näkyy myös kategoria johon resepti kuuluu ja sitä painamalla näkee muut sivustolta löytyvät reseptit jotka kuuluvat samaan kategoriaan.
+
+![reseptin muokkaaminen, poistaminen sekä kategoria johon resepti kuuluu](https://github.com/SergeiVasilyev/Cookbook/blob/main/documenti%20kuva/Kategoria%20ja%20poistaminen.png)
